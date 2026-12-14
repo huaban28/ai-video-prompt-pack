@@ -50,9 +50,9 @@ example you can swap for your engine's rate.
 引擎无关：HappyWan / 万相 / 可灵 / Veo / Sora 都能用，样章里的积分
 算法换成你引擎的费率即可。
 
-## Paid pack hypothesis — $19 founding / $39 regular (not for sale yet)
+## Paid pack hypothesis — Vertical Short Production Pack, $12 one-time USD only (not for sale yet)
 
-付费包假设价：创始价 $19 / 常规 $39，**尚未开卖**，先验证再做。
+付费包假设：《竖屏短片开拍包》$12 一次性，只收美金，**尚未开卖**，先验证再做。
 If it ships, the paid pack adds （付费包计划包含）:
 
 - 5 genre chapters at the sample's depth: 武侠 wuxia, 都市爱情 urban
