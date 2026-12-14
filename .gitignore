@@ -1,0 +1,6 @@
+# Real reference faces and private drafts — never commit.
+private/
+refs-real/
+*.private.*
+__pycache__/
+.DS_Store
