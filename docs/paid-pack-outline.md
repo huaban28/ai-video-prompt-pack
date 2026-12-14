@@ -1,10 +1,10 @@
 # 付费包大纲 Paid pack outline（假设，尚未开卖）
 
-价格假设：《竖屏短片开拍包》$12 一次性，只收美金。先过验证门槛
+价格假设：《AI视频导演工具包》$15 一次性，只收美金。先过验证门槛
 （15 位创作者看到，≥3 人要购买链接，≥5 人说出具体要用在哪部片）
 才动手做。免费样章（都市爱情一章）在 `sample/`，深度即付费章深度。
 
-Price hypothesis: Vertical Short Production Pack, $12 one-time, USD only. Built only
+Price hypothesis: AI Video Director's Toolkit, $15 one-time, USD only. Built only
 if the validation gate passes. The free sample chapter shows the depth.
 
 ## 五个题材章 Genre chapters（每章 2 个完整短片）
