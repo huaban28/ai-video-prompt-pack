@@ -110,3 +110,8 @@ use for your own films, commercial or not.
 ---
 
 By Petalworks. Not affiliated with HappyWan, Alibaba, Kling, Google, or OpenAI.
+
+
+## Waitlist
+
+Want launch/update news? [Join the waitlist](https://petalworks.pages.dev/waitlist/?product=director-toolkit&source=github-ai-video-prompt-pack) — one welcome email, then only real news. No spam, unsubscribe anytime.
